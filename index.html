@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <section id ="header">
+          <img src="./assets/logo.png" alt="">
+    </section>
+    <section id = "principal">
+
+      <button type = "button" onclick="" id = "back">&lt;- Voltar</button>
+      <h1>Compras da semana</h1>
+      <form id ="form">
+        <input type="text" name="" id="input">
+        <button id="inputButton">Adicionar item</button>
+      </form>
+
+      <ul id="list">
+        <li>
+          <div class="itemList">
+            <input type="checkbox">
+            <p>Item</p>
+            <button class = "excludeButton">
+              <img src="./assets/button.png" alt="">
+            </button>
+          </div>
+        </li>
+      </ul>
+
+      <div class="hidden" id = "removeItem" >
+        <img src="./assets/warning-circle-filled.png" alt="">
+        <p>O item foi removido da lista</p>
+        <button onclick="">
+          <img src="./assets/delete-small.png" alt="">
+        </button>
+      </div>
+  </section>
+  </main>
+  <script src="scripts.js"></script>
+</body>
+</html>
